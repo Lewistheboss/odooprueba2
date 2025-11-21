@@ -1,0 +1,9 @@
+ <extra-addons>
+    <dummy_module>
+      __init__.py
+      __manifest__.py
+    </dummy_module>
+    .gitkeep
+  </extra-addons>
+  Dockerfile
+  README.md
